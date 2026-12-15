@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101713"><title>MUVIO Privacy Policy</title>
+<style>
+    :root {
+      --background: #101713;
+      --surface: #18221c;
+      --surface-light: #202c24;
+      --green: #39d98a;
+      --green-dark: #20b875;
+      --text: #f3f7f4;
+      --muted: #a4b2a8;
+      --border: rgba(255,255,255,0.09);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+        Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    a {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #80f5b5;
+      text-decoration: underline;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(16, 23, 19, 0.94);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      max-width: 1100px;
+      margin: auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      color: var(--text);
+      font-size: 25px;
+      font-weight: 850;
+      letter-spacing: 2px;
+    }
+
+    .logo span {
+      color: var(--green);
+    }
+
+    .back-link {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .hero {
+      max-width: 1100px;
+      margin: auto;
+      padding: 75px 24px 45px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--green);
+      background: rgba(57, 217, 138, 0.10);
+      border: 1px solid rgba(57, 217, 138, 0.22);
+      border-radius: 30px;
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 58px);
+      line-height: 1.12;
+      letter-spacing: -1.5px;
+      margin-bottom: 18px;
+    }
+
+    h1 span {
+      color: var(--green);
+    }
+
+    .hero-description {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: 16px;
+    }
+
+    .updated {
+      margin-top: 22px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .layout {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px 90px;
+      display: grid;
+      grid-template-columns: 265px minmax(0, 1fr);
+      gap: 35px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 95px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      max-height: calc(100vh - 120px);
+      overflow-y: auto;
+    }
+
+    .toc h2 {
+      font-size: 14px;
+      color: var(--green);
+      margin-bottom: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .toc a {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .toc a:hover {
+      color: var(--green);
+      text-decoration: none;
+    }
+
+    .content {
+      min-width: 0;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 18px;
+      scroll-margin-top: 100px;
+    }
+
+    .section h2 {
+      font-size: 21px;
+      line-height: 1.35;
+      margin-bottom: 18px;
+      letter-spacing: -0.3px;
+    }
+
+    .section h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 21px;
+      background: var(--green);
+      border-radius: 4px;
+      margin-right: 12px;
+      vertical-align: -3px;
+    }
+
+    .section p {
+      color: #c4cec7;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+
+    .section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section ul {
+      padding-left: 22px;
+      margin: 12px 0 18px;
+      color: #c4cec7;
+      font-size: 14px;
+    }
+
+    .section li {
+      padding-left: 4px;
+      margin-bottom: 7px;
+    }
+
+    .section strong {
+      color: var(--text);
+    }
+
+    .section table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 13px;
+    }
+
+    .section th,
+    .section td {
+      text-align: left;
+      vertical-align: top;
+      padding: 12px;
+      border: 1px solid var(--border);
+      color: #c4cec7;
+    }
+
+    .section th {
+      color: var(--green);
+      background: var(--surface-light);
+    }
+
+    .contact-card {
+      background: var(--surface-light);
+      border: 1px solid rgba(57, 217, 138, 0.2);
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 15px;
+    }
+
+    .contact-card p {
+      margin-bottom: 5px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 35px 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer .footer-logo {
+      color: var(--text);
+      font-weight: 850;
+      letter-spacing: 2px;
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    footer .footer-logo span {
+      color: var(--green);
+    }
+
+    @media (max-width: 800px) {
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .toc {
+        position: relative;
+        top: auto;
+        max-height: none;
+      }
+
+      .toc-links {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0 15px;
+      }
+
+      .hero {
+        padding-top: 50px;
+      }
+
+      .section {
+        padding: 23px 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .nav {
+        padding: 15px 18px;
+      }
+
+      .hero {
+        padding-left: 18px;
+        padding-right: 18px;
+      }
+
+      .layout {
+        padding-left: 15px;
+        padding-right: 15px;
+      }
+
+      .toc-links {
+        grid-template-columns: 1fr;
+      }
+
+      .section table {
+        font-size: 11px;
+      }
+
+      .section th,
+      .section td {
+        padding: 8px;
+      }
+    }
+  
+.topbar, footer { display:none !important; }
+.hero { padding-top: 32px; }
+.layout { padding-bottom: 36px; }
+
+    .language-switch {
+      display: inline-block;
+      float: right;
+      color: var(--green);
+      border: 1px solid rgba(57,217,138,.35);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+    .language-switch:hover { background: rgba(57,217,138,.10); text-decoration:none; }
+    </style></head>
+<body>
+<section class="hero"><a class="language-switch" href="datenschutz.html">Deutsch</a><div class="eyebrow">Privacy &amp; Data Protection</div>
+<h1>Privacy at <span>MUVIO.</span></h1><p class="hero-description">Learn what personal information MUVIO processes, why it is used, and what choices and rights may be available to you.</p><p class="updated">Last updated: December 14, 2026</p></section>
+<div class="layout"><aside class="toc"><h2>Contents</h2><div class="toc-links"><a href="#s1">1. Data Controller</a><a href="#s2">2. Scope and Minimum Age</a><a href="#s3">3. General Information About Data Processing</a><a href="#s4">4. Registration and User Account</a><a href="#s5">5. User Profiles and Visibility</a><a href="#s6">6. Search, Filters, Likes, and Matches</a><a href="#s7">7. Activities and Participants</a><a href="#s8">8. Private Messages and Group Chats</a><a href="#s9">9. Location and Map Information</a><a href="#s10">10. Profile Photos and Photo Selection</a><a href="#s11">11. Push Notifications</a><a href="#s12">12. Local Storage and Technical Information</a><a href="#s13">13. Feedback, User Reports, and Blocking</a><a href="#s14">14. Sign-In With Apple and Google</a><a href="#s15">15. Email Delivery</a><a href="#s16">16. Service Providers</a><a href="#s17">17. International Data Transfers</a><a href="#s18">18. Retention and Account Deletion</a><a href="#s19">19. Your Privacy Rights</a><a href="#s20">20. Complaints</a><a href="#s21">21. Data Security</a><a href="#s22">22. Changes to This Privacy Policy</a><a href="#s23">23. Additional U.S. State Privacy Disclosures</a></div></aside>
+<main class="content"><section class="section" id="s1"><h2>1. Data Controller</h2>
+<p>The controller responsible for processing personal information in connection with the MUVIO app is:</p>
+<div class="contact-card"><p><strong>Lukas Priesnitz</strong></p><p>Auf dem Wasen 13</p><p>66822 Lebach</p><p>Germany</p><p>Email: <a href="mailto:support@muvio-app.de">support@muvio-app.de</a></p></div>
+</section><section class="section" id="s2"><h2>2. Scope and Minimum Age</h2>
+<p>This Privacy Policy applies to your use of the <strong>MUVIO</strong> mobile application and its related features and services.</p>
+<p>MUVIO is intended exclusively for individuals who are at least <strong>18 years old</strong>. By registering, you confirm that you meet this minimum age requirement.</p>
+<p>Individuals under 18 may not use MUVIO or create an account.</p>
+</section><section class="section" id="s3"><h2>3. General Information About Data Processing</h2>
+<p>We process personal information only as necessary to provide, operate, maintain, and secure MUVIO, when you have given consent where required, or when another applicable legal basis permits the processing.</p>
+<p>Because the controller is established in Germany, the EU General Data Protection Regulation (GDPR) may also apply. Processing may be based on:</p>
+<ul><li>GDPR Article 6(1)(b): to provide the app and perform the user agreement.</li><li>GDPR Article 6(1)(a): consent, where consent is required.</li><li>GDPR Article 6(1)(f): legitimate interests, including security, troubleshooting, abuse prevention, and service improvement.</li><li>GDPR Article 6(1)(c): compliance with legal obligations.</li></ul>
+<p>In the United States, additional federal and state privacy laws may apply depending on the user's state of residence and whether the applicable statutory coverage thresholds are met. The U.S. disclosures and rights in this notice apply where required by applicable law.</p>
+</section><section class="section" id="s4"><h2>4. Registration and User Account</h2>
+<p>An account is required to use MUVIO. During registration and use, we may process:</p>
+<ul><li>Email address</li><li>Username and name</li><li>Password and authentication information</li><li>Date of birth</li><li>Gender, if provided</li><li>Selected sports</li><li>Sports-related details and skill level</li><li>City or town</li><li>Profile description</li><li>Profile photo</li><li>Technical account and session information</li></ul>
+<p>Passwords are not stored in plain text; they are handled by the authentication service using protected authentication processes.</p>
+<p>Your full date of birth is used to calculate your age and is not displayed as a public profile field. Other users see only your calculated age.</p>
+<p>We use this information to create and maintain your account, authenticate you, and provide app features.</p>
+</section><section class="section" id="s5"><h2>5. User Profiles and Visibility</h2>
+<p>MUVIO allows users to find sports partners and view other users' profiles. Depending on the information you provide, the following may be visible to other signed-in MUVIO users:</p>
+<ul><li>Name or username</li><li>Profile photo</li><li>Age</li><li>Gender, where shown in the relevant profile view</li><li>City or town</li><li>Sports</li><li>Sports skill level</li><li>Profile description</li><li>Type of training partner sought</li><li>Other sports-related details</li></ul>
+<p>Your full date of birth and email address are not displayed as public profile information.</p>
+<p>Profile information is used to help other users find compatible sports partners and contact you.</p>
+</section><section class="section" id="s6"><h2>6. Search, Filters, Likes, and Matches</h2>
+<p>MUVIO offers search and filter features as well as a swipe feature. We may process selected sports, age information, distance or city, skill level, likes, skipped profiles, and resulting matches.</p>
+<p>Likes and skipped profiles are stored so that the app can operate the swipe feature and show relevant profiles.</p>
+<p>This processing supports the matching and contact features requested by users.</p>
+</section><section class="section" id="s7"><h2>7. Activities and Participants</h2>
+<p>Users can create sports activities and allow other users to join. We may process the organizer, activity title, sport, activity location, date and time, description, maximum participant count, skill level, and participant list.</p>
+<p>This information may be shown to other signed-in users when necessary to discover and organize activities.</p>
+<p>Participation is stored to provide participant lists and related group features.</p>
+</section><section class="section" id="s8"><h2>8. Private Messages and Group Chats</h2>
+<p>MUVIO supports private messages between users and group chats associated with sports activities. We may process sender and recipient, message content, message timestamp, the private chat or activity association, and chat status or read information needed to operate the feature.</p>
+<p>Messages are stored in the Supabase database and made available to the chat participants who are authorized to access them.</p>
+<p>Under the current technical implementation, activity group chats are automatically deleted 24 hours after the related activity begins. The associated group messages are deleted as well.</p>
+<p>Private messages are stored in connection with the participating accounts. When an account is deleted, private messages associated with that account as sender or recipient are deleted in accordance with the database relationships and deletion process.</p>
+<p>Message contents are not included in push notification text.</p>
+</section><section class="section" id="s9"><h2>9. Location and Map Information</h2>
+<p>MUVIO offers a map feature that allows users to make their approximate location visible to other users. It uses the city or town entered by the user, from which approximate geographic coordinates may be derived.</p>
+<p>Map visibility is voluntary, can be switched on or off in the app, and is disabled by default.</p>
+<p>The feature displays an approximate location or city. Continuous GPS tracking and display of a precise home address are not the purpose of this feature. MUVIO does not describe the map feature as collecting precise GPS location.</p>
+<p>The following external services are used for map and location features:</p>
+<ul><li><strong>OpenStreetMap / Nominatim:</strong> place search and geocoding.</li><li><strong>Esri:</strong> map tiles.</li><li><strong>unpkg:</strong> technical library files used for map display.</li><li><strong>Open-Meteo:</strong> geocoding and forecast/time-zone information.</li></ul>
+<p>When these services are used, the entered place name, technical connection information, and IP address may be transmitted to the relevant providers.</p>
+<p>The map feature is intended to show approximate places, not to monitor users.</p>
+</section><section class="section" id="s10"><h2>10. Profile Photos and Photo Selection</h2>
+<p>Users can select, upload, change, or remove a profile photo.</p>
+<p>Selected photos are stored using Supabase Storage and made available for display within the app.</p>
+<p>Image files and technical information required to store and deliver them may be processed.</p>
+<p>Your profile photo may be displayed to other users in profile, search, chat, and activity features.</p>
+<p>Photo selection takes place through the photo picker provided by the device's operating system.</p>
+</section><section class="section" id="s11"><h2>11. Push Notifications</h2>
+<p>MUVIO may send push notifications, for example about new private messages or group messages. Permission to display notifications is requested through your device's operating-system settings.</p>
+<p>For delivery, we may process the device push token, device platform (such as iOS or Android), app language, account association, and notification information needed for delivery.</p>
+<p>Expo is used for sending notifications. Delivery is then handled through Apple's push service (APNs) or Google's Firebase Cloud Messaging (FCM).</p>
+<p>Push notifications do not contain private message contents. They provide general alerts, such as a new message or group message.</p>
+<p>You can revoke notification permission at any time in your device settings.</p>
+</section><section class="section" id="s12"><h2>12. Local Storage and Technical Information</h2>
+<p>MUVIO stores certain information locally on your device, including your selected app language, session information needed for sign-in, and technical settings required to operate the app.</p>
+<p>Local storage includes the app's device storage (AsyncStorage).</p>
+<p>During technical operation, connection and diagnostic information may also be processed, including IP address, device information, operating system, request timestamps, and technical error information.</p>
+<p>This information is used to provide, maintain, troubleshoot, and secure the app.</p>
+</section><section class="section" id="s13"><h2>13. Feedback, User Reports, and Blocking</h2>
+<p>Users can send feedback, report other users, and block users within MUVIO.</p>
+<p>Feedback may include the message content, account association, app language, and submission time.</p>
+<p>Reports may include the reporting user, reported user, reason for the report, description, and report timestamp.</p>
+<p>Blocking information is stored so that blocked users can no longer interact in the same way through the app's relevant features.</p>
+<p>This information is used to review reports, improve the service, and protect users.</p>
+</section><section class="section" id="s14"><h2>14. Sign-In With Apple and Google</h2>
+<p>MUVIO allows users to link an existing account with Apple or Google and then sign in through those providers.</p>
+<p>Depending on the provider and your settings, we may process the provider account identifier, name and email address supplied by the provider, profile information you or the provider make available, and authentication/session information.</p>
+<p>MUVIO does not receive your Apple or Google account password.</p>
+<p>These providers are used for authentication and linking to an existing MUVIO account. Their own privacy notices also apply:</p>
+<p>Apple: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a></p>
+<p>Google: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></p>
+</section><section class="section" id="s15"><h2>15. Email Delivery</h2>
+<p>Resend is used to send emails related to account creation and account management, including email-address verification and password-reset emails.</p>
+<p>For these messages, Resend may process the recipient email address, email content, and technical delivery and logging information needed to send the email.</p>
+<p>More information: <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Resend Privacy Policy</a>.</p>
+</section><section class="section" id="s16"><h2>16. Service Providers</h2>
+<p>MUVIO uses external service providers for technical operation:</p>
+<table><thead><tr><th>Provider</th><th>Purpose</th></tr></thead><tbody>
+<tr><td>Supabase</td><td>Database, user management, authentication, file storage, and real-time features</td></tr>
+<tr><td>Resend</td><td>Email delivery</td></tr>
+<tr><td>Expo</td><td>Technical infrastructure and push notifications</td></tr>
+<tr><td>Apple</td><td>Sign-in and push delivery on Apple devices</td></tr>
+<tr><td>Google / Firebase</td><td>Sign-in and push delivery on Android devices</td></tr>
+<tr><td>OpenStreetMap / Nominatim</td><td>Geographic search and geocoding</td></tr>
+<tr><td>Esri</td><td>Map tiles</td></tr>
+<tr><td>unpkg</td><td>Technical library files</td></tr>
+<tr><td>Open-Meteo</td><td>Geocoding and time-zone information</td></tr>
+</tbody></table>
+<p>These providers process information as needed to perform their services. Where they act as processors or service providers, appropriate contractual and legal arrangements are used where required.</p>
+</section><section class="section" id="s17"><h2>17. International Data Transfers</h2>
+<p>Data is stored with Supabase in the West Europe region (EU, region eu-west-1).</p>
+<p>Some providers or their technical infrastructure may process personal information outside the European Economic Area, including technical connection data, email services, push services, support, diagnostics, or globally distributed infrastructure.</p>
+<p>Where required, transfers are based on applicable legal mechanisms, such as an adequacy decision by the European Commission or appropriate safeguards such as Standard Contractual Clauses under GDPR Article 46.</p>
+</section><section class="section" id="s18"><h2>18. Retention and Account Deletion</h2>
+<p>Personal information is retained only for as long as needed for the relevant purposes or as required by law.</p>
+<ul><li><strong>Account and profile information:</strong> while the account remains active; removed through the applicable account-deletion process.</li><li><strong>Profile photos:</strong> until removed or the account is deleted.</li><li><strong>Activities and participant information:</strong> while needed for activity features, or until the relevant data or account is deleted.</li><li><strong>Private messages:</strong> retained in connection with the chat and participating accounts; deleted in accordance with database relationships when an associated account is deleted.</li><li><strong>Group chats:</strong> automatically deleted 24 hours after the related activity begins.</li><li><strong>Push tokens:</strong> while the device is registered for push notifications or until account deletion.</li><li><strong>Feedback and reports:</strong> as long as needed to handle and document them or protect legitimate interests.</li><li><strong>Technical logs and backups:</strong> according to the retention periods of the relevant service providers and technical systems.</li></ul>
+<p>When an account is deleted, the account is removed through the account-deletion feature. The associated profile photo and personal information covered by the deletion process are also deleted.</p>
+<p>Some information may remain for a limited time in backups or system logs, or where retention is legally required. Such information is not used for ordinary app operations and is deleted or overwritten under the applicable retention schedules.</p>
+<p>Supabase may retain information in backups, system logs, or support records under its contractual and technical retention rules.</p>
+</section><section class="section" id="s19"><h2>19. Your Privacy Rights</h2>
+<p>Depending on the law that applies to you, you may have rights to:</p>
+<ul><li>Access or obtain information about personal information we process.</li><li>Correct inaccurate personal information.</li><li>Request deletion of personal information, subject to legal exceptions.</li><li>Receive certain information in a portable format.</li><li>Withdraw consent where processing is based on consent.</li><li>Object to or restrict certain processing where applicable.</li></ul>
+<p>Residents of certain U.S. states may have additional rights described in Section 23, including rights to opt out of certain processing. To submit a privacy request, email <a href="mailto:support@muvio-app.de">support@muvio-app.de</a> with the subject line “Privacy Request.” We may need to verify your identity before responding.</p>
+<p>For GDPR rights, requests may also be made using the contact details in Section 1.</p>
+</section><section class="section" id="s20"><h2>20. Complaints</h2>
+<p>If you are in the European Union, you may lodge a complaint with a competent data protection supervisory authority under GDPR Article 77.</p>
+<p>The supervisory authority responsible for the controller is:</p>
+<div class="contact-card"><p><strong>Independent Data Protection Center Saarland</strong></p><p>Fritz-Dobisch-Straße 12</p><p>66111 Saarbrücken</p><p>Germany</p><p>Email: poststelle@datenschutz.saarland.de</p><p>Phone: +49 681 / 94781-0</p><p><a href="https://www.datenschutz.saarland.de" target="_blank" rel="noopener noreferrer">www.datenschutz.saarland.de</a></p></div>
+<p>U.S. residents may also contact the attorney general or privacy regulator in their state, where such a complaint process is available.</p>
+</section><section class="section" id="s21"><h2>21. Data Security</h2>
+<p>We use appropriate technical and organizational measures designed to protect personal information against loss, misuse, unauthorized access, and unauthorized disclosure. These measures include protected authentication, role- and user-based access controls, Row Level Security (RLS) in the database, encrypted data transmission where supported by the relevant services, and controlled access to database and storage functions.</p>
+<p>No method of transmission or storage over the internet can be guaranteed to be completely secure.</p>
+</section><section class="section" id="s22"><h2>22. Changes to This Privacy Policy</h2>
+<p>This Privacy Policy may be updated when app features, technical processes, service providers, or legal requirements change.</p>
+<p>The current version is the version published in the app or on the associated website.</p>
+<p>Last updated: December 14, 2026.</p>
+</section><section class="section" id="s23"><h2>23. Additional U.S. State Privacy Disclosures</h2>
+<p><strong>Applicability.</strong> The United States does not have one comprehensive consumer privacy law that applies to every business. State privacy laws have different definitions, exemptions, and business-size or data-volume thresholds. This section describes rights that may apply to residents of states with comprehensive privacy laws, including California, Virginia, Colorado, Connecticut, and other states, when MUVIO is subject to the relevant law. It does not mean every law applies to MUVIO or every user.</p>
+<p><strong>Categories of personal information.</strong> Based on the features described in this notice, MUVIO may collect: (1) identifiers and account information, such as name, username, email address, IP address, and account/session identifiers; (2) user-provided profile and contact information, including city, gender if provided, date of birth, profile description, and sports details; (3) internet or electronic network activity and technical information, such as app interactions needed to operate the service, device/platform information, timestamps, and error logs; (4) approximate geolocation derived from the city you enter; (5) photographs and other user-provided visual content; and (6) inferences used to support app features, such as calculated age, sports preferences, and potential partner matches.</p>
+<p><strong>Sources.</strong> Information comes directly from you, from your device and use of the app, from Apple or Google when you choose their sign-in features, and from service providers that help operate the app.</p>
+<p><strong>Business and operational purposes.</strong> We use information to create and secure accounts, authenticate users, display profiles, provide search and matching, organize activities and chats, deliver notifications, respond to feedback and reports, prevent abuse, troubleshoot, and maintain the service.</p>
+<p><strong>Disclosures.</strong> We may disclose information to the service providers listed in Section 16 for the purposes described above. Information you choose to place in your profile or activities may be visible to other signed-in users; messages are available to the relevant chat participants. We may also disclose information when required by law or to protect rights and safety.</p>
+<p><strong>Sale and targeted advertising.</strong> MUVIO does not sell personal information for monetary consideration and does not use personal information for cross-context behavioral advertising as those terms are defined by applicable U.S. state privacy laws. MUVIO does not currently offer targeted advertising. Disclosures to infrastructure and service providers for operating the app, and visibility to other users as part of the features you request, are described separately above. If these practices change, this notice and any legally required choice mechanisms will be updated.</p>
+<p><strong>State privacy rights.</strong> Where applicable, residents may have the right to confirm whether we process their personal information and access it; obtain a portable copy; correct inaccuracies; request deletion; opt out of sale, targeted advertising, or certain profiling; and, in some states and circumstances, limit the use of sensitive personal information. California residents may also have rights to know the categories and specific pieces of personal information collected, the sources, purposes, and categories of recipients, and to limit certain uses of sensitive personal information. Some states provide a right to appeal a denied request. These rights are subject to legal exceptions and verification requirements.</p>
+<p><strong>How to submit a request.</strong> Email <a href="mailto:support@muvio-app.de">support@muvio-app.de</a> with the subject “U.S. Privacy Request.” State your request and the U.S. state in which you reside. We may ask for information reasonably necessary to verify your identity and, where permitted, your authority to act for another person. We will respond within the time required by applicable law and explain any denial and appeal process where required. We will not unlawfully discriminate against you for exercising a privacy right.</p>
+<p><strong>Global Privacy Control and opt-out signals.</strong> Because MUVIO does not sell personal information or use it for cross-context behavioral advertising, it does not currently engage in those activities. If MUVIO becomes subject to an opt-out signal requirement or begins an activity that requires an opt-out, it will provide and honor the legally required mechanism, including recognized browser-based signals where applicable.</p>
+<p><strong>Children.</strong> MUVIO is intended for adults 18 and older and is not directed to children. Users under 18 may not create an account or use the app.</p>
+<p><strong>Contact.</strong> For questions or requests, contact the controller at <a href="mailto:support@muvio-app.de">support@muvio-app.de</a>. See Section 1 for the postal address.</p>
+</section></main></div>
+</body></html>
