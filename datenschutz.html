@@ -1,7 +1,9 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
+
 <html lang="de">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101713"><title>Datenschutzerklärung | MUVIO</title>
+<head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="#101713" name="theme-color"/><title>Datenschutzerklärung | MUVIO</title>
 <style>
     :root {
       --background: #101713;
@@ -331,7 +333,7 @@
       }
     }
   
-.topbar, footer { display:none !important; }
+
 .hero { padding-top: 32px; }
 .layout { padding-bottom: 36px; }
 
@@ -376,16 +378,50 @@
     @media (max-width: 480px) {
       .language-switch { margin-bottom: 20px; }
     }
-  </style></head>
-<body>
-<section class="hero"><div class="language-switch" aria-label="Sprachauswahl">
-  <span class="active" aria-current="page" lang="de">DE</span>
-  <a href="privacy.html" lang="en" hreflang="en" aria-label="Switch to English">EN</a>
+  
+
+:root{--background:#101713;--surface:#18221c;--surface-light:#202c24;--green:#39d98a;--text:#f3f7f4;--muted:#a4b2a8;--border:rgba(255,255,255,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{background:var(--background);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.75;min-height:100vh}
+a{color:var(--green);text-decoration:none}a:hover{color:#80f5b5;text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:100;background:rgba(16,23,19,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--border)}
+.nav{max-width:1100px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{color:var(--text);font-size:25px;font-weight:850;letter-spacing:2px;text-decoration:none}.logo span{color:var(--green)}
+.home-button{color:var(--muted);font-size:14px;font-weight:650;border:1px solid rgba(57,217,138,.28);padding:8px 14px;border-radius:9px}
+.home-button:hover{background:rgba(57,217,138,.1);text-decoration:none}
+.hero{max-width:1100px;margin:auto;padding:75px 24px 45px}
+.eyebrow,.tag{display:inline-block;color:var(--green);background:rgba(57,217,138,.10);border:1px solid rgba(57,217,138,.22);border-radius:30px;padding:6px 14px;font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:22px}
+h1{font-size:clamp(36px,6vw,58px);line-height:1.12;letter-spacing:-1.5px;margin-bottom:18px;color:var(--text)}
+h1 span{color:var(--green)}
+.hero-description{color:var(--muted);max-width:650px;font-size:16px}.updated{margin-top:22px;color:var(--muted);font-size:13px}
+.layout{max-width:1100px;margin:0 auto;padding:0 24px 90px;display:grid;grid-template-columns:265px minmax(0,1fr);gap:35px;align-items:start}
+.toc{position:sticky;top:95px;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px;max-height:calc(100vh - 120px);overflow-y:auto}
+.toc h2{font-size:14px;color:var(--green);margin-bottom:14px;text-transform:uppercase;letter-spacing:1px}
+.toc a{display:block;color:var(--muted);font-size:12px;line-height:1.5;padding:7px 0;border-bottom:1px solid var(--border)}.toc a:hover{color:var(--green);text-decoration:none}
+.content{min-width:0}.section{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:30px;margin-bottom:18px;scroll-margin-top:100px}
+.section h2{font-size:21px;line-height:1.35;margin-bottom:18px;letter-spacing:-.3px;color:var(--text)}
+.section h2:before{content:"";display:inline-block;width:4px;height:21px;background:var(--green);border-radius:4px;margin-right:12px;vertical-align:-3px}
+.section p{color:#c4cec7;margin-bottom:14px;font-size:14px}.section p:last-child{margin-bottom:0}
+.section ul,.section ol{padding-left:22px;margin:12px 0 18px;color:#c4cec7;font-size:14px}.section li{padding-left:4px;margin-bottom:7px}
+.section strong,.section b{color:var(--text)}.section table{width:100%;border-collapse:collapse;margin:16px 0;font-size:13px}
+.section th,.section td{text-align:left;vertical-align:top;padding:12px;border:1px solid var(--border);color:#c4cec7}.section th{color:var(--green);background:var(--surface-light)}
+.contact-card,.section.contact{background:var(--surface-light);border:1px solid rgba(57,217,138,.2);border-radius:12px;padding:20px;margin-top:15px}
+footer{border-top:1px solid var(--border);padding:35px 24px;text-align:center;color:var(--muted);font-size:13px}
+.language-switch{display:flex;justify-content:flex-end;gap:6px;margin-bottom:24px}
+.language-switch a,.language-switch span{display:inline-flex;align-items:center;justify-content:center;min-width:46px;padding:7px 13px;border:1px solid rgba(57,217,138,.28);border-radius:9px;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.6px;text-decoration:none}
+.language-switch .active{color:#101713;background:var(--green);border-color:var(--green)}
+@media(max-width:800px){.layout{grid-template-columns:1fr;gap:20px}.toc{position:relative;top:auto;max-height:none}.toc-links{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}.hero{padding-top:50px}.section{padding:23px 20px}}
+@media(max-width:480px){.nav{padding:15px 18px}.hero{padding-left:18px;padding-right:18px}.layout{padding-left:15px;padding-right:15px}.toc-links{grid-template-columns:1fr}}
+</style></head>
+<body><header class="topbar"><nav class="nav"><a class="logo" href="index.html">MUVIO<span>.</span></a><a class="home-button" href="index.html">← Zur Startseite</a></nav></header>
+<section class="hero"><div aria-label="Sprachauswahl" class="language-switch">
+<span aria-current="page" class="active" lang="de">DE</span>
+<a aria-label="Switch to English" href="privacy.html" hreflang="en" lang="en">EN</a>
 </div><div class="eyebrow">Privacy &amp; Data Protection</div>
 <h1>Datenschutz bei <span>MUVIO.</span></h1><p class="hero-description">Deine Daten gehören dir. Hier erfährst du, welche personenbezogenen Daten wir verarbeiten, warum wir sie benötigen und welche Rechte du hast.</p><p class="updated">Stand: 16. Dezember 2026</p></section>
 <div class="layout"><aside class="toc"><h2>Inhaltsverzeichnis</h2><div class="toc-links"><a href="#s1">1. Verantwortlicher</a><a href="#s2">2. Geltungsbereich und Mindestalter</a><a href="#s3">3. Allgemeine Hinweise zur Datenverarbeitung</a><a href="#s4">4. Registrierung und Benutzerkonto</a><a href="#s5">5. Benutzerprofile und Sichtbarkeit</a><a href="#s6">6. Suche, Filter, Likes und Matches</a><a href="#s7">7. Aktivitäten und Teilnehmer</a><a href="#s8">8. Private Nachrichten und Gruppenchats</a><a href="#s9">9. Standort- und Kartendaten</a><a href="#s10">10. Profilbilder und Fotoauswahl</a><a href="#s11">11. Push-Benachrichtigungen</a><a href="#s12">12. Lokale Speicherung und technische Informationen</a><a href="#s13">13. Feedback, Nutzermeldungen und Blockierungen</a><a href="#s14">14. Anmeldung über Apple und Google</a><a href="#s15">15. E-Mail-Versand</a><a href="#s16">16. Eingesetzte Dienstleister</a><a href="#s17">17. Datenübermittlung in Drittländer</a><a href="#s18">18. Speicherdauer und Kontolöschung</a><a href="#s19">19. Rechte der betroffenen Personen</a><a href="#s20">20. Beschwerderecht bei einer Datenschutzaufsichtsbehörde</a><a href="#s21">21. Datensicherheit</a><a href="#s22">22. Änderungen dieser Datenschutzerklärung</a><a href="#s23">23. Besuch der MUVIO-Website und Hosting</a></div></aside>
 <main class="content"><section class="section" id="s1"><h2>1. Verantwortlicher</h2>
-
 <p>Verantwortlich für die Verarbeitung personenbezogener Daten im Zusammenhang mit der MUVIO-App ist:</p>
 <div class="contact-card">
 <p><strong>Lukas Priesnitz</strong></p>
@@ -395,12 +431,10 @@
 <p>E-Mail: <a href="mailto:support@muvio-app.de">support@muvio-app.de</a></p>
 </div>
 </section><section class="section" id="s2"><h2>2. Geltungsbereich und Mindestalter</h2>
-
 <p>Diese Datenschutzerklärung gilt für die Nutzung der mobilen Anwendung <strong>MUVIO</strong> sowie der damit verbundenen Funktionen und Dienste.</p>
 <p>MUVIO ist ausschließlich für Personen bestimmt, die mindestens <strong>18 Jahre alt</strong> sind. Mit der Registrierung bestätigt der Nutzer, dass er das erforderliche Mindestalter erreicht hat.</p>
 <p>Personen unter 18 Jahren dürfen MUVIO nicht nutzen und kein Benutzerkonto erstellen.</p>
 </section><section class="section" id="s3"><h2>3. Allgemeine Hinweise zur Datenverarbeitung</h2>
-
 <p>Wir verarbeiten personenbezogene Daten nur, soweit hierfür eine Rechtsgrundlage nach der DSGVO besteht. Welche Rechtsgrundlage gilt, hängt vom jeweiligen Zweck der Verarbeitung ab.</p>
 <ul>
 <li><strong>Art. 6 Abs. 1 lit. b DSGVO (Vertrag bzw. vorvertragliche Maßnahmen):</strong> Einrichtung und Verwaltung des Benutzerkontos sowie Bereitstellung der von dir angeforderten App-Funktionen, insbesondere Profile, Suche, Likes, Matches, Aktivitäten, Chats und Benachrichtigungen.</li>
@@ -410,7 +444,6 @@
 </ul>
 <p>Soweit besondere Funktionen eine gesonderte Einwilligung oder eine Berechtigung des Betriebssystems erfordern, informieren wir dich vor beziehungsweise bei Nutzung der jeweiligen Funktion. Die Nichtfreigabe optionaler Funktionen kann dazu führen, dass diese Funktion nicht oder nur eingeschränkt verfügbar ist.</p>
 </section><section class="section" id="s4"><h2>4. Registrierung und Benutzerkonto</h2>
-
 <p>Für die Nutzung von MUVIO ist ein Benutzerkonto erforderlich.</p>
 <p>Bei der Registrierung und Nutzung können insbesondere folgende Daten verarbeitet werden:</p>
 <ul>
@@ -430,7 +463,6 @@
 <p>Das vollständige Geburtsdatum wird für die Altersberechnung verwendet und nicht als öffentliches Profilmerkmal angezeigt. Anderen Nutzern wird lediglich das daraus berechnete Alter angezeigt.</p>
 <p>Die Daten werden verarbeitet, um das Benutzerkonto einzurichten, die Anmeldung zu ermöglichen und die Funktionen der App bereitzustellen.</p>
 </section><section class="section" id="s5"><h2>5. Benutzerprofile und Sichtbarkeit</h2>
-
 <p>MUVIO ermöglicht es Nutzern, Sportpartner zu finden und Profile anderer Nutzer anzusehen.</p>
 <p>Je nach den vom Nutzer hinterlegten Angaben können insbesondere folgende Informationen anderen angemeldeten MUVIO-Nutzern angezeigt werden:</p>
 <ul>
@@ -448,7 +480,6 @@
 <p>Das vollständige Geburtsdatum und die E-Mail-Adresse werden nicht als öffentliche Profilinformationen angezeigt.</p>
 <p>Die Profildaten werden verarbeitet, damit andere Nutzer passende Sportpartner finden und Kontakt aufnehmen können.</p>
 </section><section class="section" id="s6"><h2>6. Suche, Filter, Likes und Matches</h2>
-
 <p>MUVIO bietet eine Such- und Filterfunktion sowie eine Swipe-Funktion.</p>
 <p>Dabei werden unter anderem folgende Angaben verarbeitet:</p>
 <ul>
@@ -463,7 +494,6 @@
 <p>Die Verarbeitung erfolgt zur Durchführung der von den Nutzern gewünschten Kontakt- und Vermittlungsfunktionen. Such- und Filterergebnisse sowie Matches werden anhand der von Nutzern angegebenen Kriterien und ihrer Interaktionen innerhalb der App bereitgestellt.</p>
 <p>Nach der derzeit vorgesehenen Funktionsweise trifft MUVIO keine ausschließlich automatisierten Entscheidungen, die gegenüber Nutzern rechtliche Wirkung entfalten oder sie in ähnlich erheblicher Weise beeinträchtigen. Die App kann jedoch automatisiert Profile anhand ausgewählter Sportarten, Altersangaben, Entfernung und weiterer Kriterien anzeigen oder sortieren.</p>
 </section><section class="section" id="s7"><h2>7. Aktivitäten und Teilnehmer</h2>
-
 <p>Nutzer können sportliche Aktivitäten erstellen und anderen Nutzern die Teilnahme ermöglichen.</p>
 <p>Dabei können insbesondere folgende Daten verarbeitet werden:</p>
 <ul>
@@ -480,7 +510,6 @@
 <p>Diese Informationen werden anderen angemeldeten Nutzern angezeigt, soweit dies für die Auffindbarkeit und Organisation der Aktivitäten erforderlich ist.</p>
 <p>Die Teilnahme an einer Aktivität wird gespeichert, damit Teilnehmerlisten und zugehörige Gruppenfunktionen bereitgestellt werden können.</p>
 </section><section class="section" id="s8"><h2>8. Private Nachrichten und Gruppenchats</h2>
-
 <p>MUVIO ermöglicht private Nachrichten zwischen Nutzern sowie Gruppenchats im Zusammenhang mit sportlichen Aktivitäten.</p>
 <p>Dabei werden insbesondere folgende Daten verarbeitet:</p>
 <ul>
@@ -495,7 +524,6 @@
 <p>Private Nachrichten werden im Zusammenhang mit dem Benutzerkonto gespeichert. Bei einer Kontolöschung werden private Nachrichten, die dem gelöschten Konto als Absender oder Empfänger zugeordnet sind, nach dem derzeitigen Löschverfahren entfernt, soweit sie diesem Konto zugeordnet sind.</p>
 <p>Push-Benachrichtigungen können allgemeine Hinweise auf neue Nachrichten enthalten. Der Nachrichteninhalt selbst wird nach der derzeitigen Konfiguration nicht in den Push-Text aufgenommen.</p>
 </section><section class="section" id="s9"><h2>9. Standort- und Kartendaten</h2>
-
 <p>MUVIO bietet eine Kartenfunktion, über die Nutzer ihren ungefähren Standort für andere Nutzer sichtbar machen können.</p>
 <p>Hierfür wird der vom Nutzer angegebene Wohnort beziehungsweise die angegebene Stadt verwendet. Daraus können ungefähre geografische Koordinaten abgeleitet werden.</p>
 <p>Die Sichtbarkeit auf der Karte ist freiwillig und kann vom Nutzer in der App ein- und ausgeschaltet werden. Die Sichtbarkeit ist standardmäßig deaktiviert.</p>
@@ -510,14 +538,12 @@
 <p>Bei der Nutzung dieser Dienste können insbesondere die eingegebene Ortsangabe, technische Verbindungsdaten und die IP-Adresse an die jeweiligen Anbieter übermittelt werden.</p>
 <p>Die Kartenfunktion dient der Anzeige ungefährer Orte und nicht der Überwachung von Nutzern.</p>
 </section><section class="section" id="s10"><h2>10. Profilbilder und Fotoauswahl</h2>
-
 <p>Nutzer können ein Profilbild auswählen, hochladen, ändern oder entfernen.</p>
 <p>Die ausgewählten Bilder werden über Supabase Storage gespeichert und für die Darstellung innerhalb der App bereitgestellt. Der hierfür verwendete Bucket ist derzeit als öffentlich konfiguriert. Das bedeutet, dass eine Person, die die konkrete Bild-URL kennt oder erhält, das betreffende Bild grundsätzlich auch ohne Anmeldung bei MUVIO abrufen kann.</p>
 <p>Die App verwendet Profilbilder zur Anzeige in Profil-, Such-, Chat- und Aktivitätsfunktionen. Die Datenbank- und Speicherverwaltungsrechte sind davon getrennt und werden durch Zugriffsregeln beschränkt; diese Regeln verhindern jedoch nicht den Abruf eines Bildes über eine öffentliche Bild-URL.</p>
 <p>Dabei können Bilddateien sowie technische Informationen zur Speicherung und Bereitstellung verarbeitet werden. Die Auswahl eines Bildes erfolgt über die Fotoauswahl des jeweiligen Betriebssystems.</p>
 <p>Lade daher nur Bilder hoch, die du anderen Nutzern und Personen mit Zugriff auf die Bild-URL zeigen möchtest.</p>
 </section><section class="section" id="s11"><h2>11. Push-Benachrichtigungen</h2>
-
 <p>MUVIO kann Push-Benachrichtigungen versenden, beispielsweise bei neuen privaten Nachrichten oder Gruppennachrichten.</p>
 <p>Hierfür wird die Zustimmung zur Anzeige von Benachrichtigungen über die Systemeinstellungen des jeweiligen Endgeräts benötigt.</p>
 <p>Zur Zustellung werden insbesondere folgende Daten verarbeitet:</p>
@@ -532,7 +558,6 @@
 <p>Die Push-Benachrichtigungen enthalten keine privaten Nachrichteninhalte. Sie informieren beispielsweise allgemein über eine neue Nachricht oder Gruppennachricht.</p>
 <p>Die Berechtigung für Push-Benachrichtigungen kann jederzeit über die Einstellungen des Endgeräts widerrufen werden.</p>
 </section><section class="section" id="s12"><h2>12. Lokale Speicherung und technische Informationen</h2>
-
 <p>MUVIO speichert bestimmte Informationen lokal auf dem Endgerät.</p>
 <p>Hierzu gehören insbesondere:</p>
 <ul>
@@ -544,7 +569,6 @@
 <p>Darüber hinaus können im Rahmen des technischen Betriebs Verbindungs- und Diagnosedaten verarbeitet werden. Hierzu können insbesondere IP-Adresse, Geräteinformationen, Betriebssystem, Zeitpunkte von Anfragen und technische Fehlerinformationen gehören.</p>
 <p>Solche Daten dienen der Bereitstellung, Stabilität und Sicherheit der App. In der derzeit vorliegenden Paketübersicht ist kein eigenständiger, typischer Analytics- oder Crash-Reporting-Dienst wie Google Analytics oder Sentry als direkte App-Abhängigkeit aufgeführt. Daraus lässt sich jedoch nicht ausschließen, dass technische Protokoll- oder Diagnosedaten durch die eingesetzten Plattformen und Dienstleister verarbeitet werden.</p>
 </section><section class="section" id="s13"><h2>13. Feedback, Nutzermeldungen und Blockierungen</h2>
-
 <p>Nutzer können innerhalb von MUVIO Feedback übermitteln, andere Nutzer melden und Nutzer blockieren.</p>
 <p>Bei Feedback können insbesondere folgende Informationen gespeichert werden:</p>
 <ul>
@@ -558,7 +582,6 @@
 <p>Normale App-Nutzer erhalten keinen Lesezugriff auf die Meldungstabelle. Der Zugriff ist auf entsprechend autorisierte Verwaltungs- beziehungsweise Datenbankzugriffe beschränkt. Eine allgemeine Einsichtnahme durch andere Nutzer findet nicht statt.</p>
 <p>Blockierungen werden gespeichert, damit blockierte Nutzer im Rahmen der vorgesehenen App-Funktionen nicht mehr wie zuvor miteinander interagieren können. Feedback, Meldungen und Blockierungen dienen der Bearbeitung von Anliegen, der Durchsetzung von Nutzungsregeln, der Missbrauchsverhinderung und dem Schutz der Nutzer.</p>
 </section><section class="section" id="s14"><h2>14. Anmeldung über Apple und Google</h2>
-
 <p>MUVIO bietet die Möglichkeit, bestehende Benutzerkonten mit Apple oder Google zu verknüpfen und sich anschließend über diese Anbieter anzumelden.</p>
 <p>Dabei können insbesondere folgende Daten verarbeitet werden:</p>
 <ul>
@@ -573,14 +596,12 @@
 <p>Apple: <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apple Datenschutz</a></p>
 <p>Google: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Datenschutz</a></p>
 </section><section class="section" id="s15"><h2>15. E-Mail-Versand</h2>
-
 <p>Für die Versendung von E-Mails im Zusammenhang mit der Kontoerstellung und Kontoverwaltung wird der Dienst <strong>Resend</strong> eingesetzt.</p>
 <p>Hierüber können insbesondere E-Mails zur Bestätigung der E-Mail-Adresse und zum Zurücksetzen des Passworts versendet werden.</p>
 <p>Dabei werden insbesondere die E-Mail-Adresse des Empfängers, der Inhalt der jeweiligen E-Mail sowie für den Versand erforderliche technische Zustell- und Protokolldaten verarbeitet.</p>
 <p>Weitere Informationen zum Datenschutz bei Resend:</p>
 <p><a href="https://resend.com/legal/privacy-policy" rel="noopener noreferrer" target="_blank">Resend Datenschutzbestimmungen</a></p>
 </section><section class="section" id="s16"><h2>16. Eingesetzte Dienstleister</h2>
-
 <p>Für den technischen Betrieb von MUVIO werden externe Dienstleister eingesetzt.</p>
 <p>Hierzu gehören insbesondere:</p>
 <table>
@@ -604,17 +625,15 @@
 </table>
 <p>Die genannten Anbieter erhalten Daten nur, soweit dies für die jeweilige Funktion oder technische Leistung erforderlich ist. Je nach Dienst können dies insbesondere Konto- und Authentifizierungsdaten, E-Mail-Adressen, Push-Token, Ortsanfragen, IP-Adressen und technische Verbindungsdaten sein. Die konkrete Datenverarbeitung richtet sich zusätzlich nach den Datenschutzinformationen der jeweiligen Anbieter.</p>
 <p>Die Anbieter können je nach Funktion als Auftragsverarbeiter, Unterauftragsverarbeiter oder eigenständig Verantwortliche tätig sein. Supabase veröffentlicht einen Auftragsverarbeitungszusatz (Data Processing Addendum, DPA), der unter anderem den Einsatz von Unterauftragsverarbeitern und internationale Verarbeitungen regelt. Resend stellt ebenfalls Datenschutz- und Vertragsinformationen einschließlich eines DPA bereit. Für die jeweiligen Dienste gelten die Vertragsbedingungen und Datenschutzunterlagen, die für das konkret genutzte Konto und den gebuchten Dienst vereinbart beziehungsweise einbezogen wurden. Die Anbieterunterlagen können sich ändern.</p>
-<p>Weiterführende Informationen: <a href="https://supabase.com/legal/customer-resources/data-processing-addendum" target="_blank" rel="noopener noreferrer">Supabase DPA</a>, <a href="https://supabase.com/legal/customer-resources/subprocessor-list" target="_blank" rel="noopener noreferrer">Supabase-Unterauftragsverarbeiter</a>, <a href="https://resend.com/legal" target="_blank" rel="noopener noreferrer">Resend Legal / DPA</a> und <a href="https://expo.dev/privacy/subprocessors" target="_blank" rel="noopener noreferrer">Expo-Unterauftragsverarbeiter</a>.</p>
+<p>Weiterführende Informationen: <a href="https://supabase.com/legal/customer-resources/data-processing-addendum" rel="noopener noreferrer" target="_blank">Supabase DPA</a>, <a href="https://supabase.com/legal/customer-resources/subprocessor-list" rel="noopener noreferrer" target="_blank">Supabase-Unterauftragsverarbeiter</a>, <a href="https://resend.com/legal" rel="noopener noreferrer" target="_blank">Resend Legal / DPA</a> und <a href="https://expo.dev/privacy/subprocessors" rel="noopener noreferrer" target="_blank">Expo-Unterauftragsverarbeiter</a>.</p>
 </section><section class="section" id="s17"><h2>17. Datenübermittlung in Drittländer</h2>
-
 <p>Die primäre Supabase-Projektregion ist nach der derzeitigen Projekteinstellung West-Europa (EU, Region eu-west-1). Die Datenbank befindet sich damit in der EU. Dies bedeutet jedoch nicht, dass sämtliche Verarbeitungen durch Supabase und seine Unterauftragnehmer ausschließlich innerhalb des Europäischen Wirtschaftsraums (EWR) stattfinden.</p>
 <p><strong>Resend (E-Mail-Versand):</strong> Nach den Angaben von Resend werden Kundendaten, einschließlich E-Mail-Inhalten, Zustellprotokollen, Webhook-Daten und Kontoinformationen, in den Vereinigten Staaten gespeichert. Resend gibt an, Übermittlungen aus dem EWR auf die EU-Standardvertragsklauseln (SCC) seines Data Processing Addendum (DPA) und ergänzend auf seine Teilnahme am EU-US Data Privacy Framework zu stützen. Das DPA gilt nach den Angaben von Resend für jedes Konto und wird mit Abschluss der Anmeldung beziehungsweise des Vertrags wirksam.</p>
 <p><strong>Supabase (Datenbank, Authentifizierung und Speicherung):</strong> Obwohl die primäre Datenbank in Irland betrieben wird, beschreibt Supabase mögliche internationale Übermittlungen beziehungsweise Zugriffe, insbesondere in die USA und nach Singapur, etwa im Zusammenhang mit Support und global verteilten Diensten. Supabase sieht in seinem DPA für entsprechende Übermittlungen EU-Standardvertragsklauseln vor. Welche konkreten Daten und Unterauftragnehmer im Einzelfall betroffen sind, richtet sich nach dem DPA und der aktuellen Unterauftragsverarbeiterliste.</p>
 <p><strong>Expo sowie Apple und Google (Push-Benachrichtigungen):</strong> MUVIO verwendet Expo für Push-Benachrichtigungen; die Zustellung erfolgt über Apple Push Notification service (APNs) beziehungsweise Firebase Cloud Messaging (FCM) von Google. Expo nennt Apple und Google in seiner Unterauftragsverarbeiterliste mit Sitz in den USA als Anbieter für die Zustellung von Push-Benachrichtigungen. Dabei können insbesondere Push-Tokens und die zur Zustellung erforderlichen Benachrichtigungsdaten verarbeitet werden. Expo weist in seiner Datenschutzerklärung auf internationale Übermittlungen und auf geeignete Garantien wie Standardvertragsklauseln hin, soweit diese gesetzlich erforderlich sind.</p>
 <p>Für Übermittlungen personenbezogener Daten in Drittländer gelten die Voraussetzungen der Art. 44 ff. DSGVO. Als Übermittlungsgrundlage kommen – abhängig vom jeweiligen Anbieter und Datenfluss – ein Angemessenheitsbeschluss, insbesondere das EU-US Data Privacy Framework bei zertifizierten US-Empfängern, oder geeignete Garantien wie die EU-Standardvertragsklauseln in Betracht. Die jeweils einschlägige Grundlage und die dazugehörigen Vertragsunterlagen ergeben sich aus den für den konkreten Dienst geltenden Vereinbarungen und den aktuellen Anbieterinformationen.</p>
-<p>Weitere Informationen: <a href="https://supabase.com/legal/customer-resources/data-processing-addendum" target="_blank" rel="noopener noreferrer">Supabase DPA</a>, <a href="https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq" target="_blank" rel="noopener noreferrer">Supabase – Datenstandorte und internationale Übermittlungen</a>, <a href="https://resend.com/security/gdpr" target="_blank" rel="noopener noreferrer">Resend – GDPR und internationale Übermittlungen</a>, <a href="https://resend.com/legal/dpa" target="_blank" rel="noopener noreferrer">Resend DPA</a> und <a href="https://expo.dev/privacy/subprocessors" target="_blank" rel="noopener noreferrer">Expo-Unterauftragsverarbeiter</a>.</p>
+<p>Weitere Informationen: <a href="https://supabase.com/legal/customer-resources/data-processing-addendum" rel="noopener noreferrer" target="_blank">Supabase DPA</a>, <a href="https://supabase.com/legal/privacy-resources/data-residency-and-transfers-faq" rel="noopener noreferrer" target="_blank">Supabase – Datenstandorte und internationale Übermittlungen</a>, <a href="https://resend.com/security/gdpr" rel="noopener noreferrer" target="_blank">Resend – GDPR und internationale Übermittlungen</a>, <a href="https://resend.com/legal/dpa" rel="noopener noreferrer" target="_blank">Resend DPA</a> und <a href="https://expo.dev/privacy/subprocessors" rel="noopener noreferrer" target="_blank">Expo-Unterauftragsverarbeiter</a>.</p>
 </section><section class="section" id="s18"><h2>18. Speicherdauer und Kontolöschung</h2>
-
 <p>Personenbezogene Daten werden nur so lange gespeichert, wie dies für die jeweiligen Zwecke erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen.</p>
 <p>Für die einzelnen Datenkategorien gelten folgende Grundsätze:</p>
 <ul>
@@ -633,7 +652,6 @@
 <p>Es ist möglich, dass einzelne Daten aufgrund gesetzlicher Pflichten oder in technischen Sicherungskopien und Systemprotokollen noch für einen begrenzten Zeitraum vorhanden sind. Solche Daten werden nach Ablauf der jeweiligen Aufbewahrungsfristen gelöscht oder überschrieben und nicht mehr für den regulären App-Betrieb verwendet.</p>
 <p>Supabase beschreibt in seinem veröffentlichten DPA für erfasste Kundendaten grundsätzlich eine Löschung innerhalb von 30 Tagen nach einem Löschereignis; Daten in Systemprotokollen können nach diesem DPA nach dem dort genannten Zeitplan, höchstens jedoch 365 Tage ab dem Löschereignis, aufbewahrt werden. Diese Fristen gelten nur, soweit der betreffende DPA Bestandteil des für MUVIO geltenden Vertrags ist und keine gesetzliche Aufbewahrungspflicht entgegensteht. Für andere Anbieter gelten deren jeweilige Vertrags- und Löschfristen. Backups und technische Protokolle können deshalb zeitversetzt gelöscht werden.</p>
 </section><section class="section" id="s19"><h2>19. Rechte der betroffenen Personen</h2>
-
 <p>Nutzer haben nach Maßgabe der gesetzlichen Voraussetzungen folgende Rechte:</p>
 <ul>
 <li><strong>Auskunft (Art. 15 DSGVO):</strong> Recht auf Auskunft über die verarbeiteten personenbezogenen Daten.</li>
@@ -648,7 +666,6 @@
 <p>Beruht eine Verarbeitung auf berechtigten Interessen, kannst du aus Gründen, die sich aus deiner besonderen Situation ergeben, nach Art. 21 DSGVO Widerspruch einlegen. Gegen Direktwerbung besteht ein jederzeitiges Widerspruchsrecht. Außerdem hast du das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren.</p>
 <p>Die Bereitstellung bestimmter Konto- und Profildaten ist für die Nutzung der Kernfunktionen erforderlich. Ohne diese Angaben kann MUVIO gegebenenfalls nicht oder nicht vollständig genutzt werden. Die Bereitstellung optionaler Angaben und die Aktivierung freiwilliger Funktionen ist grundsätzlich freiwillig.</p>
 </section><section class="section" id="s20"><h2>20. Beschwerderecht bei einer Datenschutzaufsichtsbehörde</h2>
-
 <p>Betroffene Personen haben gemäß Art. 77 DSGVO das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren, wenn sie der Ansicht sind, dass die Verarbeitung ihrer personenbezogenen Daten gegen Datenschutzrecht verstößt.</p>
 <p>Die für den Verantwortlichen zuständige Datenschutzaufsichtsbehörde ist:</p>
 <div class="contact-card">
@@ -662,7 +679,6 @@
 <p><a href="https://www.datenschutz.saarland.de/" rel="noopener noreferrer" target="_blank">www.datenschutz.saarland.de</a></p>
 </div>
 </section><section class="section" id="s21"><h2>21. Datensicherheit</h2>
-
 <p>Es werden angemessene technische und organisatorische Maßnahmen eingesetzt, um personenbezogene Daten vor Verlust, Missbrauch, unberechtigtem Zugriff und unbefugter Offenlegung zu schützen.</p>
 <p>Hierzu gehören insbesondere:</p>
 <ul>
@@ -674,7 +690,6 @@
 </ul>
 <p>Trotz angemessener Sicherheitsmaßnahmen kann eine vollständige Sicherheit der Datenübertragung und Datenspeicherung im Internet nicht garantiert werden.</p>
 </section><section class="section" id="s22"><h2>22. Änderungen dieser Datenschutzerklärung</h2>
-
 <p>Diese Datenschutzerklärung kann angepasst werden, wenn sich Funktionen, technische Abläufe, eingesetzte Dienstleister oder rechtliche Anforderungen ändern.</p>
 <p>Es gilt jeweils die in der App beziehungsweise auf der zugehörigen Internetseite veröffentlichte aktuelle Fassung.</p>
 <p><strong>Stand: 16. Dezember 2026</strong></p>
@@ -683,9 +698,8 @@
 <p>Diese Datenschutzerklärung gilt auch für den Besuch der MUVIO-Website, soweit dort auf sie verwiesen wird. Die Website wird derzeit über <strong>GitHub Pages</strong> bereitgestellt. Anbieter des Hosting-Dienstes ist GitHub. Beim Aufruf der Website verarbeitet GitHub nach eigenen Angaben insbesondere die IP-Adresse des Besuchers zu Sicherheitszwecken. Je nach Anfrage können außerdem technische Verbindungs- und Zugriffsdaten verarbeitet werden, die zur Auslieferung, Stabilität und Sicherheit der Website erforderlich sind.</p>
 <p>Die Verarbeitung dieser Daten erfolgt durch den Hosting-Anbieter nach dessen Datenschutzinformationen und Vertragsbedingungen. MUVIO erhält nicht notwendigerweise Zugriff auf sämtliche beim Hosting-Anbieter anfallenden Protokolldaten. Die hier verwendeten statischen HTML-Seiten enthalten nach der derzeitigen Dateifassung keine eingebundenen Werbe-, Analyse- oder Tracking-Skripte und keine Formulare zur Eingabe personenbezogener Daten. Die bloße Verlinkung auf externe Anbieter-Websites führt erst dann zu einer Datenübermittlung an diese Anbieter, wenn ein solcher Link angeklickt wird.</p>
 <p>Soweit wir für die Bereitstellung und Sicherheit der Website verantwortlich sind, stützen wir die damit verbundene Verarbeitung auf unser berechtigtes Interesse an einer sicheren und funktionsfähigen Website gemäß Art. 6 Abs. 1 lit. f DSGVO. Die Interessen und Rechte der Besucher werden dabei berücksichtigt.</p>
-<p>Weitere Informationen zur Datenverarbeitung durch GitHub findest du in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a> sowie in den <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" target="_blank" rel="noopener noreferrer">Informationen zu GitHub Pages</a>.</p>
+<p>Weitere Informationen zur Datenverarbeitung durch GitHub findest du in der <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">Datenschutzerklärung von GitHub</a> sowie in den <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" rel="noopener noreferrer" target="_blank">Informationen zu GitHub Pages</a>.</p>
 <p>MUVIO setzt nach der derzeitigen Planung keine Werbe- oder Trackingdienste ein, um Besucher über verschiedene Websites hinweg zu verfolgen oder ihnen personalisierte Werbung anzuzeigen. Die vom Hosting-Anbieter aus Sicherheitsgründen verarbeiteten Zugriffsdaten sind davon zu unterscheiden.</p>
 </section>
-
 </main></div>
-</body></html>
+<footer>© 2026 MUVIO · <a href="mailto:support@muvio-app.de">support@muvio-app.de</a></footer></body></html>
