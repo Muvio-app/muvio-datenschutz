@@ -334,9 +334,54 @@
 .topbar, footer { display:none !important; }
 .hero { padding-top: 32px; }
 .layout { padding-bottom: 36px; }
-</style></head>
+
+    .language-switch {
+      display: flex;
+      justify-content: flex-end;
+      gap: 6px;
+      margin-bottom: 24px;
+    }
+
+    .language-switch a,
+    .language-switch span {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 46px;
+      padding: 7px 13px;
+      border: 1px solid rgba(57, 217, 138, 0.28);
+      border-radius: 9px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-decoration: none;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .language-switch a:hover {
+      color: var(--green);
+      background: rgba(57, 217, 138, 0.10);
+      border-color: var(--green);
+      text-decoration: none;
+    }
+
+    .language-switch .active {
+      color: #101713;
+      background: var(--green);
+      border-color: var(--green);
+      cursor: default;
+    }
+
+    @media (max-width: 480px) {
+      .language-switch { margin-bottom: 20px; }
+    }
+  </style></head>
 <body>
-<section class="hero"><div class="eyebrow">Privacy &amp; Data Protection</div>
+<section class="hero"><div class="language-switch" aria-label="Language selection">
+  <a href="MUVIO_Datenschutz_DE.html" lang="de" hreflang="de" aria-label="Auf Deutsch wechseln">DE</a>
+  <span class="active" aria-current="page" lang="en">EN</span>
+</div><div class="eyebrow">Privacy &amp; Data Protection</div>
 <h1>Privacy at <span>MUVIO.</span></h1><p class="hero-description">Learn what personal information MUVIO processes, why it is used, and what choices and rights may be available to you.</p><p class="updated">Last updated: December 16, 2026</p></section>
 <div class="layout"><aside class="toc"><h2>Contents</h2><div class="toc-links"><a href="#s1">1. Data Controller</a><a href="#s2">2. Scope and Minimum Age</a><a href="#s3">3. General Information About Data Processing</a><a href="#s4">4. Registration and User Account</a><a href="#s5">5. User Profiles and Visibility</a><a href="#s6">6. Search, Filters, Likes, and Matches</a><a href="#s7">7. Activities and Participants</a><a href="#s8">8. Private Messages and Group Chats</a><a href="#s9">9. Location and Map Information</a><a href="#s10">10. Profile Photos and Photo Selection</a><a href="#s11">11. Push Notifications</a><a href="#s12">12. Local Storage and Technical Information</a><a href="#s13">13. Feedback, User Reports, and Blocking</a><a href="#s14">14. Sign-In With Apple and Google</a><a href="#s15">15. Email Delivery</a><a href="#s16">16. Service Providers</a><a href="#s17">17. International Data Transfers</a><a href="#s18">18. Retention and Account Deletion</a><a href="#s19">19. Your Privacy Rights</a><a href="#s20">20. Complaints</a><a href="#s21">21. Data Security</a><a href="#s22">22. Changes to This Privacy Policy</a><a href="#s23">23. Additional U.S. State Privacy Disclosures</a></div></aside>
 <main class="content"><section class="section" id="s1"><h2>1. Data Controller</h2>
